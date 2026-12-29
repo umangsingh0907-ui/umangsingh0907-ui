@@ -1,48 +1,49 @@
-![Umang Singh · Aerospace Engineering and Machine Learning](./flight.svg)
+![Umang Singh · Aerospace Engineering and AI/ML](./flight.svg)
 
-**[LinkedIn](https://www.linkedin.com/in/umang-singh-746a50431/)** &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
+I’m a **B.Tech Aerospace Engineering** student at **KIIT University**, Bhubaneswar. I’m currently studying [**Artificial Intelligence and Machine Learning**](https://www.masaischool.com/iit-patna/ai-ml) through **Masai** and **Vishlesan i-Hub, IIT Patna**.
 
-I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning machine learning and backend development by building Python applications and testing how they handle real-world questions.
+I use Python to explore two questions. How do we choose a model for a real application? And how do we find the cases where our code fails?
+
+[**LinkedIn ↗**](https://www.linkedin.com/in/umang-singh-746a50431/) &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [AdversaryForge](#adversaryforge)
 
 ## Swiggy Care Copilot
 
-*“My order arrived, but the drinks are missing. What happens next?”*
+*“My order arrived, but the drinks are missing.”*
 
-I built a food delivery support simulator to explore how a system can route that ticket, find the relevant policy and flag orders for human review. The project uses synthetic data.
+I built a food delivery support simulator that routes messages like this to one of six queues, retrieves the relevant policy and flags orders for human review. It runs on synthetic data.
 
 [![UGP3ICE menu, order tracking and support chat](./inside.svg)](https://swiggy-care-copilot-live-1.onrender.com/)
 
-**My database work** · I designed and built the [PostgreSQL database](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live#database-design) on Neon and connected it to the FastAPI app on Render. I kept 4,000 sample orders separate from new demo orders, indexed order history by owner and time, and stored chat history in JSONB.
+**[Try the demo ↗](https://swiggy-care-copilot-live-1.onrender.com/)** &nbsp; · &nbsp; [Web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live) &nbsp; · &nbsp; [Models and evaluation](https://github.com/umangsingh0907-ui/swiggy-care-copilot)
 
-| Explore | What you'll find |
-| --- | --- |
-| [Try the demo](https://swiggy-care-copilot-live-1.onrender.com/) | UGP3ICE sign-in and demo account creation. Render may take a minute to start. |
-| [Explore the web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live) | Order tracking, support chat and a FastAPI backend |
-| [Review the models](https://github.com/umangsingh0907-ui/swiggy-care-copilot) | Refund risk prediction, six-way ticket classification and policy retrieval |
+**Model selection.** MiniLM with an MLP scored 0.978 macro-F1 on the test set. I chose TF-IDF with logistic regression (0.950) for routing because it skips the sentence embedding step. [Compare the classifiers](https://github.com/umangsingh0907-ui/swiggy-care-copilot/blob/main/docs/text_report.md).
+
+**Database design.** I built the [PostgreSQL database on Neon](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live#database-design) and connected it to FastAPI on Render. I separated 4,000 sample orders from new demo orders, indexed order history by owner and time, and stored chat history in JSONB.
 
 <details>
-<summary>View screenshots · Sign in and create an account</summary>
+<summary>Opening the demo for the first time</summary>
+
+Render may take a minute to start. Choose **New here? Create account** on the UGP3ICE sign-in page. Use fictional details and a unique demo password.
 
 ![UGP3ICE sign-in and registration screens](./demo.svg)
 
 </details>
 
-**One design choice** · The API uses TF-IDF and logistic regression for ticket routing. MiniLM scored higher on the test set, but the simpler model can route a ticket without computing a sentence embedding. [See the comparison](https://github.com/umangsingh0907-ui/swiggy-care-copilot/blob/main/docs/text_report.md).
-
 ## AdversaryForge
 
-I contributed to [AdversaryForge](https://github.com/sushimwork/adversaryforge), a team project for competitive programming problem setters. It compares C++ and Python solutions, generates test cases within the problem constraints and shrinks failing inputs to make bugs easier to reproduce.
+I contributed to a team project that helps competitive programming authors test their problems. AdversaryForge compares C++ and Python solutions, generates inputs within the problem constraints and shrinks failing cases so the author can reproduce a bug.
 
-[View my commits](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui)
+[**Explore the project**](https://github.com/sushimwork/adversaryforge) &nbsp; · &nbsp; [My contributions](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui)
 
 ## Tools I use
 
-`Python` · `C` · `HTML` · `FastAPI` · `scikit-learn` · `PostgreSQL`
+`Python` · `scikit-learn` · `XGBoost` · `FastAPI` · `PostgreSQL` · `C` · `HTML`
 
-## GitHub activity
-
-Project commits from 1–29 December 2026, excluding this profile repository.
+<details>
+<summary>GitHub activity · 47 project commits · 1–29 December 2026</summary>
 
 | [Care Copilot · Models](https://github.com/umangsingh0907-ui/swiggy-care-copilot/commits?author=umangsingh0907-ui) | [Care Copilot · Web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live/commits?author=umangsingh0907-ui) | [AdversaryForge](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui) |
 | :---: | :---: | :---: |
 | **31** | **13** | **3** |
+
+</details>
