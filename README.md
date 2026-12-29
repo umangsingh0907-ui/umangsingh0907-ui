@@ -1,8 +1,10 @@
-# Hi, I'm Umang Singh 👋
+![Umang Singh · Aerospace Engineering and Machine Learning](./flight.svg)
+
+**[LinkedIn](https://www.linkedin.com/in/umang-singh-746a50431/)** &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
 
 I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning machine learning and backend development by building Python applications and testing how they handle real-world questions.
 
-## Featured project · Swiggy Care Copilot
+## Swiggy Care Copilot
 
 *“My order arrived, but the drinks are missing. What happens next?”*
 
@@ -14,8 +16,29 @@ I built a food delivery support simulator to explore how a system can route that
 | [Explore the web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live) | Order tracking, support chat and a FastAPI backend |
 | [Review the models](https://github.com/umangsingh0907-ui/swiggy-care-copilot) | Refund risk prediction, six-way ticket classification and policy retrieval |
 
+<details>
+<summary>View screenshots · Sign in and create an account</summary>
+
+![UGP3ICE sign-in and registration screens](./demo.svg)
+
+</details>
+
 **One design choice** · The API uses TF-IDF and logistic regression for ticket routing. MiniLM scored higher on the test set, but the simpler model can route a ticket without computing a sentence embedding. [See the comparison](https://github.com/umangsingh0907-ui/swiggy-care-copilot/blob/main/docs/text_report.md).
+
+## AdversaryForge
+
+I contributed to [AdversaryForge](https://github.com/sushimwork/adversaryforge), a team project for competitive programming problem setters. It compares C++ and Python solutions, generates test cases within the problem constraints and shrinks failing inputs to make bugs easier to reproduce.
+
+[View my commits](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui)
 
 ## Tools I use
 
 `Python` · `C` · `HTML` · `FastAPI` · `scikit-learn` · `PostgreSQL`
+
+## GitHub activity
+
+Project commits from 1–29 December 2026, excluding this profile repository.
+
+| [Care Copilot · Models](https://github.com/umangsingh0907-ui/swiggy-care-copilot/commits?author=umangsingh0907-ui) | [Care Copilot · Web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live/commits?author=umangsingh0907-ui) | [AdversaryForge](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui) |
+| :---: | :---: | :---: |
+| **31** | **12** | **3** |
