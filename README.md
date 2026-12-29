@@ -1,6 +1,6 @@
 ![Umang Singh · Aerospace Engineering and Machine Learning](./flight.svg)
 
-[Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
+**[LinkedIn](https://www.linkedin.com/in/umang-singh-746a50431/)** &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
 
 I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning machine learning and backend development by building Python applications and testing how they handle real-world questions.
 
