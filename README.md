@@ -1,6 +1,6 @@
 ![Umang Singh · Aerospace Engineering and Machine Learning](./flight.svg)
 
-**[LinkedIn](https://www.linkedin.com/in/umang-singh-746a50431/)** &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
+[Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [Live demo](https://swiggy-care-copilot-live-1.onrender.com/)
 
 I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning machine learning and backend development by building Python applications and testing how they handle real-world questions.
 
@@ -9,6 +9,8 @@ I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning 
 *“My order arrived, but the drinks are missing. What happens next?”*
 
 I built a food delivery support simulator to explore how a system can route that ticket, find the relevant policy and flag orders for human review. The project uses synthetic data.
+
+[![UGP3ICE menu, order tracking and support chat](./inside.svg)](https://swiggy-care-copilot-live-1.onrender.com/)
 
 **My database work** · I designed and built the [PostgreSQL database](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live#database-design) on Neon and connected it to the FastAPI app on Render. I kept 4,000 sample orders separate from new demo orders, indexed order history by owner and time, and stored chat history in JSONB.
 
