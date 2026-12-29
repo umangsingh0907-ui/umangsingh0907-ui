@@ -10,6 +10,8 @@ I study Aerospace Engineering at KIIT University in Bhubaneswar. I’m learning 
 
 I built a food delivery support simulator to explore how a system can route that ticket, find the relevant policy and flag orders for human review. The project uses synthetic data.
 
+**My database work** · I designed and built the [PostgreSQL database](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live#database-design) on Neon and connected it to the FastAPI app on Render. I kept 4,000 sample orders separate from new demo orders, indexed order history by owner and time, and stored chat history in JSONB.
+
 | Explore | What you'll find |
 | --- | --- |
 | [Try the demo](https://swiggy-care-copilot-live-1.onrender.com/) | UGP3ICE sign-in and demo account creation. Render may take a minute to start. |
@@ -41,4 +43,4 @@ Project commits from 1–29 December 2026, excluding this profile repository.
 
 | [Care Copilot · Models](https://github.com/umangsingh0907-ui/swiggy-care-copilot/commits?author=umangsingh0907-ui) | [Care Copilot · Web app](https://github.com/umangsingh0907-ui/swiggy-care-copilot-live/commits?author=umangsingh0907-ui) | [AdversaryForge](https://github.com/sushimwork/adversaryforge/commits?author=umangsingh0907-ui) |
 | :---: | :---: | :---: |
-| **31** | **12** | **3** |
+| **31** | **13** | **3** |
