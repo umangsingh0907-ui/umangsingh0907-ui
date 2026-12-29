@@ -1,4 +1,4 @@
-![Umang Singh · Aerospace Engineering and AI/ML](./flight.svg)
+![Umang Singh · Aerospace Engineering and AI/ML](./orbit.svg)
 
 I’m a **B.Tech Aerospace Engineering** student at **KIIT University**, Bhubaneswar. I’m currently studying [**Artificial Intelligence and Machine Learning**](https://www.masaischool.com/iit-patna/ai-ml) through **Masai** and **Vishlesan i-Hub, IIT Patna**.
 
