@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="432" viewBox="0 0 1200 432" role="img">
+<title>AETHER AI · Butterfly Effect Engine</title>
+<desc>Illustrative scenario. Halving the final pass-through rate from 80 to 40 percent reduces the projected drop in fuel use from 12 to 6 percent.</desc>
+<defs>
+<linearGradient id="paper" x2="1" y2=".45"><stop stop-color="#fff9ef"/><stop offset="1" stop-color="#f1decd"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffbe8d"/><stop offset="1" stop-color="#ffd1a8" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="1200" height="432" rx="25"/></clipPath>
+<style>
+text{font-family:'Segoe UI',Arial,sans-serif;fill:#302821}
+.k{font-size:16px;letter-spacing:2px;font-weight:700;fill:#994123}
+.h{font-family:Georgia,serif;font-size:46px}
+.label{font-size:22px;font-weight:500}
+.val{font-size:26px;font-weight:700}
+.dim{font-size:18px;fill:#67584d}
+.b{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+.spin{animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.a{animation:first 8s infinite}
+.b{animation:second 8s infinite}
+@keyframes first{0%,37%,94%,100%{opacity:1}44%,87%{opacity:0}}
+@keyframes second{0%,44%,87%,100%{opacity:0}51%,80%{opacity:1}}
+.dot{animation:slide 8s ease-in-out infinite}
+@keyframes slide{0%,37%,94%,100%{transform:translateX(0)}51%,80%{transform:translateX(-164px)}}
+.fill{animation:shrink 8s ease-in-out infinite;transform-origin:624px 0}
+@keyframes shrink{0%,37%,94%,100%{transform:scaleX(1)}51%,80%{transform:scaleX(.5)}}
+}
+</style></defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="432" fill="url(#paper)"/>
+<circle cx="101" cy="97" r="159" fill="url(#glow)" opacity=".65"/>
+<g transform="translate(105 99)"><g class="spin" stroke="#b14b28" fill="none" stroke-width="1.5"><ellipse rx="55" ry="20" transform="rotate(0)"/><ellipse rx="55" ry="20" transform="rotate(12)"/><ellipse rx="55" ry="20" transform="rotate(24)"/><ellipse rx="55" ry="20" transform="rotate(36)"/><ellipse rx="55" ry="20" transform="rotate(48)"/><ellipse rx="55" ry="20" transform="rotate(60)"/><ellipse rx="55" ry="20" transform="rotate(72)"/><ellipse rx="55" ry="20" transform="rotate(84)"/><ellipse rx="55" ry="20" transform="rotate(96)"/><ellipse rx="55" ry="20" transform="rotate(108)"/><ellipse rx="55" ry="20" transform="rotate(120)"/><ellipse rx="55" ry="20" transform="rotate(132)"/><ellipse rx="55" ry="20" transform="rotate(144)"/><ellipse rx="55" ry="20" transform="rotate(156)"/><ellipse rx="55" ry="20" transform="rotate(168)"/><circle cx="64" cy="0" r="4" fill="#b14b28"/></g></g>
+<text x="190" y="99" class="h">Aether AI</text>
+<text x="194" y="129" class="k">DEEP RESEARCH</text>
+<text x="50" y="222" class="h">What changes</text>
+<text x="50" y="277" class="h">when fuel prices rise?</text>
+<text x="52" y="341" class="label">Trace the claim. Test the assumptions.</text>
+<text x="52" y="382" class="dim">Two saved sources   ·   PBS News and e61</text>
+<rect x="570" y="33" width="592" height="374" rx="23" fill="#955126" opacity=".09"/>
+<rect x="566" y="26" width="592" height="374" rx="23" fill="#fffefa" stroke="#dfcbb8"/>
+<text x="608" y="74" class="k">BUTTERFLY EFFECT ENGINE</text>
+<text x="608" y="124" class="label">Fuel price</text><text class="val" x="1114" y="124" text-anchor="end">+50%</text>
+<text x="608" y="169" class="label">Distance driven</text><text class="val" x="1114" y="169" text-anchor="end">−15%</text>
+<path d="M608 192H1114" stroke="#e6d8c6"/>
+<text x="608" y="231" class="dim">Driving to fuel use · Assumed rate</text>
+<rect x="624" y="263" width="410" height="8" rx="4" fill="#ebdfd5"/>
+<rect class="fill" x="624" y="263" width="328" height="8" rx="4" fill="#b34c27"/>
+<circle class="dot" cx="952" cy="267" r="12" fill="#b34c27" stroke="white" stroke-width="3"/>
+<rect x="595" y="303" width="537" height="71" rx="15" fill="#f7e9dd"/>
+<text x="614" y="346" class="label">Projected fuel use</text>
+<g text-anchor="end"><g class="a"><text class="val" x="1114" y="275">80%</text><text x="1114" y="353" class="h" style="fill:#9d3e22">−12%</text></g>
+<g class="b"><text class="val" x="1114" y="275">40%</text><text x="1114" y="353" class="h" style="fill:#9d3e22">−6%</text></g></g>
+</g></svg>
