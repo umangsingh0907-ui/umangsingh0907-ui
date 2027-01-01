@@ -6,6 +6,16 @@ I use Python to explore two questions. How do we choose a model for a real appli
 
 [**LinkedIn ↗**](https://www.linkedin.com/in/umang-singh-746a50431/) &nbsp; · &nbsp; [Repositories](https://github.com/umangsingh0907-ui?tab=repositories) &nbsp; · &nbsp; [AdversaryForge](#adversaryforge)
 
+## AETHER AI
+
+I built **AETHER AI** solo for **Quackathon**. It turns research questions into briefs with numbered citations. I connected Exa, Tavily, OpenAlex and Wikipedia through **Produck MCP** and built the passage ranking and comparison logic in JavaScript.
+
+**[Try the live demo ↗](https://aether-ai-quackathon.onrender.com/)** &nbsp; · &nbsp; [Source code](https://github.com/umangsingh0907-ui/AETHER-AI) &nbsp; · &nbsp; [Watch the feature tour](https://github.com/umangsingh0907-ui/AETHER-AI/raw/refs/heads/main/docs/aether-feature-tour.mp4)
+
+**Checking evidence.** My Claim Mutation Tracker flags changes in figures, units and wording across publishers. Challenge Mode helps readers find counterevidence. A decision stress test shows whether removing one publisher changes the recommendation.
+
+**Testing assumptions.** I built the Butterfly Effect Engine to show how assumptions shape a projection. In the free demo, changing one assumption cuts the projected drop in fuel use from 12% to 6% while the cited evidence stays the same.
+
 ## Swiggy Care Copilot
 
 *“My order arrived, but the drinks are missing.”*
